@@ -10,7 +10,6 @@ import imgTerrazaPanoramicaSoo from '../media/terraza-panoramica-soo.jpg';
 import imgBanoVistaPiscina from '../media/bano-vista-piscina.jpg';
 import imgBanoInteriorClaraboya from '../media/bano-interior-claraboya.jpg';
 import imgLogoMuroThePerfectView from '../media/logo-muro-the-perfect-view.jpg';
-import imgCartelPromocional from '../media/cartel-promocional.jpg';
 
 export interface GalleryItemData {
   id: string;
@@ -143,15 +142,5 @@ export const INITIAL_GALLERY_ITEMS: GalleryItemData[] = [
     description: 'Rótulo en forja negra con el emblema del sol sobre las olas y tipografía en cursiva, el rincón predilecto para las fotografías de recuerdo de tus invitados.',
     imageSrc: imgLogoMuroThePerfectView,
     accentColor: '#171717',
-  },
-  {
-    id: 'cartel-promocional',
-    title: 'Cartel Informativo del Espacio',
-    subtitle: 'Terraza Lounge para celebraciones · Tel. +34 626 53 79 85',
-    category: 'detalles',
-    categoryLabel: 'Identidad & Estilo',
-    description: 'Cartel oficial de alquiler de espacio para eventos: ideal para celebraciones, reuniones y eventos privados. Alquiler de 12:00 a 20:00 h.',
-    imageSrc: imgCartelPromocional,
-    accentColor: '#CA8A04',
   },
 ];

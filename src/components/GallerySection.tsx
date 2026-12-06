@@ -114,7 +114,7 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
                 : 'text-stone-600 hover:text-stone-900'
             }`}
           >
-            Detalles & Cartel
+            Detalles
           </button>
         </div>
 
